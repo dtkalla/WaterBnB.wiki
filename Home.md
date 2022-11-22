@@ -1,0 +1,9 @@
+Welcome to the Airbnb-clone wiki!
+
+# AirBnb clone design documents:
+
++ List of MVPs
++ Database Schema
++ Sample State
++ Front end routes/components
++ Back end routes
