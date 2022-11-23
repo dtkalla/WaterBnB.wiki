@@ -23,6 +23,14 @@
 
 - id; integer; not null, primary key
 - reserver_id; integer; not null, foreign key
-...
+- listing_id; integer; not null, foreign key
+- start_date, datetime, not null
+- end_date, datetime, not null
 - created_at; datetime; not null
-- updated_at; datetime; not null 
+- updated_at; datetime; not null
+
+### Review
+
+- id; integer; not null, primary key
+- reviewer_id; integer; not null, foreign key
+- listing_id; integer; not null, foreign key
