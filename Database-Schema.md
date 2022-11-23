@@ -1,13 +1,28 @@
 # Database schema
 
-{| class="wikitable"
-|+ Caption text
-|-
-! Header text !! Header text !! Header text
-|-
-| Example || Example || Example
-|-
-| Example || Example || Example
-|-
-| Example || Example || Example
-|}
+### User
+
+- id; integer; not null, primary key
+- username; string; not null, unique
+- phone_number; string; not null, unique
+- password_digest; string; not null
+- session_token; string; not null
+- created_at; datetime; not null
+- updated_at; datetime; not null
+
+### Listing
+
+- id; integer; not null, primary key
+- lister_id; integer; not null, foreign key
+- description; bigtext; not null
+- pictures, etc. (?)
+- created_at; datetime; not null
+- updated_at; datetime; not null
+
+### Reservation
+
+- id; integer; not null, primary key
+- reserver_id; integer; not null, foreign key
+...
+- created_at; datetime; not null
+- updated_at; datetime; not null 
