@@ -21,6 +21,7 @@
 * This uses the Google Maps API, allowing users to see nearby places
 
 ### Reviews (CRUD feature) -- 2 days
-* Users can write reviews of places they've stayed, including ratings in multiple categories
+* Users can write reviews of places they've stayed
+* Users can rate the places in multiple categories
 
 ### Production README -- 0.5 days
