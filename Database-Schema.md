@@ -20,7 +20,7 @@
 | lister_id       | integer  | not null, foreign key     |
 | pictures        | url      | not null                  |
 | description     | string   | not null                  |
-| location        | location | not null                  }
+| location        | location | not null                  |
 | created_at      | datetime | not null                  |
 | updated_at      | datetime | not null                  |
 
