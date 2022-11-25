@@ -2,8 +2,9 @@
 
 ### User
 
-| id              | integer  | not null, primary key     |
+| column name     | data type| details                   |
 |-----------------|----------|---------------------------|
+| id              | integer  | not null, primary key     |
 | username        | string   | not null, unique, indexed |
 | phone_number    | string   | not null, unique, indexed |
 | password_digest | string   | not null                  |
@@ -13,8 +14,9 @@
 
 ### Listing
 
-| id              | integer  | not null, primary key     |
+| column name     | data type| details                   |
 |-----------------|----------|---------------------------|
+| id              | integer  | not null, primary key     |
 | username        | string   | not null, unique, indexed |
 | phone_number    | string   | not null, unique, indexed |
 | password_digest | string   | not null                  |
@@ -24,8 +26,9 @@
 
 ### Reservation
 
-| id          | integer  | not null, primary key |
+| column name | data type| details               |
 |-------------|----------|-----------------------|
+| id          | integer  | not null, primary key |
 | reserver_id | integer  | not null, foreign key |
 | listing_id  | integer  | not null, foreign key |
 | start_date  | datetime | not null              |
@@ -35,8 +38,9 @@
 
 ### Review
 
-| id          | integer  | not null, primary key |
+| column name | data type| details               |
 |-------------|----------|-----------------------|
+| id          | integer  | not null, primary key |
 | reviewer_id | integer  | not null, foreign key |
 | listing_id  | integer  | not null, foreign key |
 | review_text | text     |                       |
