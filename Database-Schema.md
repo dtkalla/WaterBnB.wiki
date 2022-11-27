@@ -45,6 +45,6 @@
 | reviewer_id | integer  | not null, foreign key |
 | listing_id  | integer  | not null, foreign key |
 | review_text | text     |                       |
-| rating      | text     | not null              |
+| rating      | integer  | not null              |
 | created_at  | datetime | not null              |
 | updated_at  | datetime | not null              |
