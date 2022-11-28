@@ -12,6 +12,8 @@
 | created_at      | datetime | not null                  |
 | updated_at      | datetime | not null                  |
 
+has_many :listings, reservations, reviews
+
 ### Listing
 
 | column name     | data type| details                   |
@@ -25,6 +27,9 @@
 | created_at      | datetime | not null                  |
 | updated_at      | datetime | not null                  |
 
+belongs_to :lister
+has_many :reservers, reviews
+
 ### Reservation
 
 | column name | data type| details               |
@@ -37,6 +42,9 @@
 | created_at  | datetime | not null              |
 | updated_at  | datetime | not null              |
 
+belongs_to :reserver
+has_one :review
+
 ### Review
 
 | column name | data type| details               |
@@ -48,3 +56,5 @@
 | rating      | integer  | not null              |
 | created_at  | datetime | not null              |
 | updated_at  | datetime | not null              |
+
+belongs_to :user, :listing, :reservation
