@@ -1,3 +1,5 @@
+#TODO normalize state
+
 # Sample State
 
 {  
