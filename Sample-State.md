@@ -1,5 +1,3 @@
-#TODO normalize state
-
 # Sample State
 
 {  
@@ -8,38 +6,50 @@ entities: {
     1: {  
       id: 1,  
       name: 'Daniel',  
-	email: 'daniel@gmail.com'  
+	email: 'daniel@gmail.com',  
+      listing_ids: [1,2],  
+      reservation_ids: [],  
+      review_ids: []  
 	}  
     2: {  
       id: 2,  
       name: 'Ben',  
-	email: 'ben@yahoo.com'  
-	}  
+	email: 'ben@yahoo.com',  
+      listing_ids: [3],  
+      reservation_ids: [1],  
+      review_ids: [1]  	
+    }  
   },  
   listings: {  
     1: {  
       id: 1,  
       lister_id: 1,  
       pictures: 'url.com/1476',  
-	description: "Make sure to try hot pot while you're here!"  
-	latitude: 40.7596  
-	longitude: -73.8299  
+	description: "Make sure to try hot pot while you're here!",  
+	latitude: 40.7596,  
+	longitude: -73.8299,  
+        reservation_ids: [],  
+        review_ids: []
     },  
     2: {  
       id: 2,  
       lister_id: 1,  
       pictures: 'url.com/1478',  
-	description: "Better than Paris, more of a fairytale Europe feel."  
-	latitude: 44.8378  
-	longitude: -0.5792  
+	description: "Better than Paris, more of a fairytale Europe feel.",  
+	latitude: 44.8378,  
+	longitude: -0.5792,  
+        reservation_ids: [1],  
+        review_ids: [1]
     },  
     3: {  
       id: 3,  
       lister_id: 2,  
       pictures: 'otherurl.com/489',  
-	description: "West coast best coast!"  
-	latitude: 33.7701  
-	longitude: -118.1937  
+	description: "West coast best coast!",  
+	latitude: 33.7701,  
+	longitude: -118.1937,  
+        reservation_ids: [],  
+        review_ids: []
     },  
   },  
   reservations: {  
@@ -61,8 +71,8 @@ entities: {
     },  
   },  
   ui: {  
-    loading: true/false,  
-    modal: true/false  
+    loading: false,  
+    modal: false  
   },  
   errors: {  
     login: ["Incorrect username or password"],  
