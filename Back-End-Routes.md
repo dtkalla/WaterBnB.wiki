@@ -8,12 +8,13 @@ listings
 GET /api/listings - returns listings
 GET /api/listings/:id - returns specific listing
 POST /api/listings - creates a new listing
-PATCH /api/listings/:id - edit a listing
+PUT /api/listings/:id - edit a listing
 DELETE /api/listings/:id - remove a listing
 
 reservations
-POST /api/listings/:id/reservations - make a reservation
-GET /api/listings/:id/reservations/new - make a reservation
+POST /api/reservations - make a reservation
+GET /api/reservations/new - make a reservation
 
 reviews
-POST ...
+POST /api/reviews - make a review
+GET /api/reviews - return reviews
