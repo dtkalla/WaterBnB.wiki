@@ -3,12 +3,16 @@
 `/login`  
 `/signup`  
 `/feed`   
-`- listings available, homepage`  
+- `listings available, homepage`  
+
 `/users/:userId`  
-`- user profile`  
+- `user profile`  
+
 `/listings/new`  
-`- create a listing`  
+- `create a listing`  
+
 `/listings/:listingId`  
-`- listing show`  
+- `listing show`  
+
 `/listings/:listingId/edit`  
-`- update a listing`  
+- `update a listing`  
