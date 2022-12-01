@@ -1,14 +1,14 @@
 # MVPs:
 
-1. Hosting on Render
+### 1. Hosting on Render
 
-2. Account creation & login, demo user login -- 2 days
+### 2. Account creation & login, demo user login -- 2 days
 * Users can sign up and login
 * Usernames and passwords are validated
 * People can login as demo users to see how it works without creating an account
 * CUD functions require login
 
-3. Listings (CRUD feature) -- 3 days
+### 3. Listings (CRUD feature) -- 3 days
 * Users can offer accommodations to other users
 * Listings have pictures and lots of details
 
