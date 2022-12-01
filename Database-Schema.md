@@ -1,20 +1,20 @@
 # Database schema
 
-### User
+### `users`
 
-| column name     | data type| details                   |
-|-----------------|----------|---------------------------|
-| id              | integer  | not null, primary key     |
-| username        | string   | not null, unique, indexed |
-| email           | string   | not null, unique, indexed |
-| password_digest | string   | not null                  |
-| session_token   | string   | not null                  |
-| created_at      | datetime | not null                  |
-| updated_at      | datetime | not null                  |
+| column name       | data type| details                   |
+|-------------------|----------|---------------------------|
+| `id`              | integer  | not null, primary key     |
+| `username`        | string   | not null, unique, indexed |
+| `email`           | string   | not null, unique, indexed |
+| `password_digest` | string   | not null                  |
+| `session_token`   | string   | not null                  |
+| `created_at`      | datetime | not null                  |
+| `updated_at`      | datetime | not null                  |
 
 has_many :listings, reservations, reviews
 
-### Listing
+### `listings`
 
 | column name     | data type| details                   |
 |-----------------|----------|---------------------------|
