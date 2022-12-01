@@ -32,8 +32,10 @@
 | `created_at`    | datetime | not null                  |
 | `updated_at`    | datetime | not null                  |
 
-belongs_to :lister
-has_many :reservers, reviews
++ `belongs_to lister
++ `lister_id` references `users`
++ `has_many reservers`
++ `has_many reviews`
 
 ### `reservations`
 
