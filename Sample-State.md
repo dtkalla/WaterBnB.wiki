@@ -8,17 +8,11 @@ entities: {
       id: 1,  
       name: 'Daniel',  
 	email: 'daniel@gmail.com',  
-      listingIds: [1,2],  
-      reservationIds: [],  
-      reviewIds: []  
 	}  
     2: {  
       id: 2,  
       name: 'Ben',  
-	email: 'ben@yahoo.com',  
-      listingIds: [3],  
-      reservationIds: [1],  
-      reviewIds: [1]  	
+	email: 'ben@yahoo.com',  	
     }  
   },  
   listings: {  
@@ -29,8 +23,6 @@ entities: {
 	description: "Make sure to try hot pot while you're here!",  
 	latitude: 40.7596,  
 	longitude: -73.8299,  
-        reservationIds: [],  
-        reviewIds: []
     },  
     2: {  
       id: 2,  
@@ -39,8 +31,6 @@ entities: {
 	description: "Better than Paris, more of a fairytale Europe feel.",  
 	latitude: 44.8378,  
 	longitude: -0.5792,  
-        reservationIds: [1],  
-        reviewIds: [1]
     },  
     3: {  
       id: 3,  
@@ -49,8 +39,6 @@ entities: {
 	description: "West coast best coast!",  
 	latitude: 33.7701,  
 	longitude: -118.1937,  
-        reservationIds: [],  
-        reviewIds: []
     },  
   },  
   reservations: {  
