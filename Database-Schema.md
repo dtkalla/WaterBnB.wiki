@@ -34,6 +34,7 @@
 
 + `belongs_to lister`
 + `lister_id` references `users`
++ index on `lister_id`
 + `has_many reservers`
 + `has_many reviews`
 
@@ -49,8 +50,13 @@
 | `created_at`  | datetime | not null              |
 | `updated_at`  | datetime | not null              |
 
-belongs_to :reserver
-has_one :review
++ `belongs_to reserver`
++ `reserver_id` references `users`
++ index on `reserver_id`
++ `belongs_to listing`
++ `listing_id` references `listings`
++ index on `listing_id`
++ `has_one review`
 
 ### `reviews`
 
@@ -64,4 +70,10 @@ has_one :review
 | `created_at`  | datetime | not null              |
 | `updated_at`  | datetime | not null              |
 
-belongs_to :user, :listing, :reservation
++ `belongs_to reviewer`
++ `reviewer_id` references `users`
++ index on `reviewer_id`
++ `belongs_to listing`
++ `listing_id` references `listings`
++ index on `listing_id`
++ `belongs_to reservation`
