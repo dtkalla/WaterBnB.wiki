@@ -1,5 +1,6 @@
 # Sample State
 
+```
 {  
 entities: {  
   users: {  
@@ -80,3 +81,4 @@ entities: {
   session: { currentUserId: 1 },  
 }  
 }
+```
