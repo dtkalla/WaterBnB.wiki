@@ -79,6 +79,6 @@ entities: {
     login: ["Incorrect username or password"],  
   },  
   session: { currentUserId: 1 },  
-}  
+ }  
 }
 ```
