@@ -18,43 +18,43 @@ has_many :listings, reservations, reviews
 
 | column name     | data type| details                   |
 |-----------------|----------|---------------------------|
-| id              | integer  | not null, primary key     |
-| lister_id       | integer  | not null, foreign key     |
-| pictures        | url      | not null                  |
-| description     | string   | not null                  |
-| latitude        | decimal  | not null                  |
-| longitude       | decimal  | not null                  |
-| created_at      | datetime | not null                  |
-| updated_at      | datetime | not null                  |
+| `id`            | integer  | not null, primary key     |
+| `lister_id`     | integer  | not null, foreign key     |
+| `pictures`      | url      | not null                  |
+| `description`   | string   | not null                  |
+| `latitude`      | decimal  | not null                  |
+| `longitude`     | decimal  | not null                  |
+| `created_at`    | datetime | not null                  |
+| `updated_at`    | datetime | not null                  |
 
 belongs_to :lister
 has_many :reservers, reviews
 
-### Reservation
+### `reservations`
 
-| column name | data type| details               |
-|-------------|----------|-----------------------|
-| id          | integer  | not null, primary key |
-| reserver_id | integer  | not null, foreign key |
-| listing_id  | integer  | not null, foreign key |
-| start_date  | datetime | not null              |
-| end_date    | datetime | not null              |
-| created_at  | datetime | not null              |
-| updated_at  | datetime | not null              |
+| column name   | data type| details               |
+|---------------|----------|-----------------------|
+| `id`          | integer  | not null, primary key |
+| `reserver_id` | integer  | not null, foreign key |
+| `listing_id`  | integer  | not null, foreign key |
+| `start_date`  | datetime | not null              |
+| `end_date`    | datetime | not null              |
+| `created_at`  | datetime | not null              |
+| `updated_at`  | datetime | not null              |
 
 belongs_to :reserver
 has_one :review
 
-### Review
+### `reviews`
 
-| column name | data type| details               |
-|-------------|----------|-----------------------|
-| id          | integer  | not null, primary key |
-| reviewer_id | integer  | not null, foreign key |
-| listing_id  | integer  | not null, foreign key |
-| review_text | text     |                       |
-| rating      | integer  | not null              |
-| created_at  | datetime | not null              |
-| updated_at  | datetime | not null              |
+| column name   | data type| details               |
+|---------------|----------|-----------------------|
+| `id`          | integer  | not null, primary key |
+| `reviewer_id` | integer  | not null, foreign key |
+| `listing_id`  | integer  | not null, foreign key |
+| `review_text` | text     |                       |
+| `rating`      | integer  | not null              |
+| `created_at`  | datetime | not null              |
+| `updated_at`  | datetime | not null              |
 
 belongs_to :user, :listing, :reservation
