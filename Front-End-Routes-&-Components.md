@@ -3,6 +3,7 @@
 `/`
 + `ListingsIndex`
   + `Listing`  
++ `Searchbar`  
 
 `/login`  
 + `LoginForm`  
