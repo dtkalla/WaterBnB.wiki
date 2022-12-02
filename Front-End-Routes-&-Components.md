@@ -1,18 +1,29 @@
 # Front End Routes & Components
 
+`/`
++ `ListingsIndex`
+  + `Listing`  
+
 `/login`  
++ `LoginForm`  
+
 `/signup`  
-`/feed`   
-- `listings available, homepage`  
++ `SignupForm`   
 
 `/users/:userId`  
-- `user profile`  
++ `Profile` 
++ `ReservationsIndex`  
+  + `Reservation`   
 
 `/listings/new`  
-- `create a listing`  
++ `ListingCreateForm`  
 
 `/listings/:listingId`  
-- `listing show`  
++ `Map`  
++ `Calendar`  
++ `Description`  
++ `Reviews`  
++ `Cart`  
 
 `/listings/:listingId/edit`  
-- `update a listing`  
++ `UpdateListingForm`  
