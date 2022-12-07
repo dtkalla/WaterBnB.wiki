@@ -23,6 +23,9 @@ entities: {
 	description: "Make sure to try hot pot while you're here!",  
 	latitude: 40.7596,  
 	longitude: -73.8299,  
+        price: 45,  
+        city: Flushing,  
+        country: New York,  
     },  
     2: {  
       id: 2,  
@@ -31,6 +34,9 @@ entities: {
 	description: "Better than Paris, more of a fairytale Europe feel.",  
 	latitude: 44.8378,  
 	longitude: -0.5792,  
+        price: 91,  
+        city: Bordeaux,  
+        country: France,  
     },  
     3: {  
       id: 3,  
@@ -39,6 +45,9 @@ entities: {
 	description: "West coast best coast!",  
 	latitude: 33.7701,  
 	longitude: -118.1937,  
+        price: 117,  
+        city: Long Beach,  
+        country: California,  
     },  
   },  
   reservations: {  
