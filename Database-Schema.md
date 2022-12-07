@@ -26,6 +26,8 @@
 | `id`            | integer  | not null, primary key     |
 | `lister_id`     | integer  | not null, foreign key     |
 | `pictures`      | url      | not null                  |
+| `city`          | string   | not null, indexed         |
+| `country`       | string   | not null, indexed         |
 | `description`   | string   | not null                  |
 | `latitude`      | decimal  | not null                  |
 | `longitude`     | decimal  | not null                  |
@@ -35,6 +37,8 @@
 + `belongs_to lister`
 + `lister_id` references `users`
 + index on `lister_id`
++ index on `city`
++ index on `country`
 + `has_many reservers`
 + `has_many reviews`
 
