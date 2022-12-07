@@ -27,6 +27,7 @@
 | `lister_id`     | integer  | not null, foreign key     |
 | `pictures`      | url      | not null                  |
 | `city`          | string   | not null, indexed         |
+| `price`         | string   | not null                  |
 | `country`       | string   | not null, indexed         |
 | `description`   | string   | not null                  |
 | `latitude`      | decimal  | not null                  |
