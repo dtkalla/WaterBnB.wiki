@@ -1,4 +1,4 @@
-Welcome to the Airbnb-clone wiki!  Check out [the live site on Render](https://render.com/dtkalla/AirBnbClone)!
+Welcome to the Airbnb-clone wiki!  Check out [the live site on Render](https://waterbnb.onrender.com/)!
 
 # AirBnb clone design documents:
 
